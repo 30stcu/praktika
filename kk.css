@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Адаптивный хедер */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #adb6ff;
+    gap: 15px;
+}
+
+header img {
+    height: 50px;
+    max-width: 100%;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    margin: 5px 10px;
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icons img {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* Основной контент */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #ffffff;
+}
+
+.empty-bag h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.continue-shopping {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.continue-shopping:hover {
+    background-color: #555;
+}
+
+/* Адаптивный футер */
+footer {
+    background-color: #adb6ff;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: auto;
+}
+
+footer div {
+    margin-bottom: 10px;
+}
+
+footer h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+footer p, footer a {
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-country {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Медиа-запросы */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    nav {
+        order: 3;
+        width: 100%;
+        margin-top: 10px;
+    }
+    
+    .icons {
+        order: 2;
+    }
+    
+    .empty-bag h1 {
+        font-size: 20px;
+    }
+    
+    .continue-shopping {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px;
+    }
+    
+    nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    nav a {
+        margin: 3px 0;
+        font-size: 14px;
+    }
+    
+    main {
+        padding: 20px 15px;
+    }
+    
+    .empty-bag h1 {
+        font-size: 18px;
+    }
+    
+    footer {
+        padding: 15px;
+    }
+}

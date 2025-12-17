@@ -1,0 +1,263 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #adb6ff;
+    padding: 0 20px;
+}
+
+header img {
+    height: 100px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icons img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.form-container {
+    max-width: 400px;
+    width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background: rgb(198, 252, 184);
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.form-container button:hover {
+    background: #a0e896;
+}
+
+.form-container button a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+}
+
+footer {
+    background-color: #adb6ff;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-top: 1px solid #e0e0e0;
+}
+
+footer div {
+    width: 30%;
+    margin-bottom: 10px;
+}
+
+footer h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+footer p, footer a {
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: auto;
+}
+
+/* Адаптивность для регистрации */
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 15px;
+    }
+    
+    header img {
+        height: 80px;
+    }
+    
+    nav {
+        order: 2;
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    
+    .icons {
+        order: 1;
+    }
+    
+    main {
+        padding: 30px 15px;
+    }
+    
+    .form-container {
+        padding: 25px;
+        margin: 0 10px;
+    }
+    
+    footer {
+        padding: 25px 30px;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    footer div {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+    
+    nav {
+        order: 3;
+        width: 100%;
+    }
+    
+    .icons {
+        order: 2;
+    }
+    
+    nav a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+    
+    .form-container {
+        padding: 20px;
+        margin: 0 5px;
+    }
+    
+    .form-container h2 {
+        font-size: 20px;
+    }
+    
+    .form-container input {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .form-container button {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    footer {
+        padding: 20px;
+    }
+    
+    footer h3 {
+        font-size: 15px;
+    }
+    
+    footer p, footer a {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 320px) {
+    header {
+        padding: 10px;
+    }
+    
+    nav a {
+        margin: 0 5px;
+        font-size: 13px;
+    }
+    
+    .form-container {
+        padding: 15px;
+    }
+    
+    .form-container h2 {
+        font-size: 18px;
+    }
+}
